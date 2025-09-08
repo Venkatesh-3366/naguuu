@@ -1,0 +1,127 @@
+.sec1{
+    display: flex;
+    height:99vh;
+    align-items: center;
+    gap:60px;
+
+}
+.sec1-1 img{
+    width: 250px;
+    border-radius:30%;
+    margin-left: 100px;
+}
+
+.sec1-2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+.sec1-2-1{
+    font-weight: 600;
+}
+h1{
+    font-size: 45px;
+    color: darkorange;
+}
+.sec1-2-2{
+    font-weight: 600;
+    font-size: 22px;
+}
+p{
+    font-size: 18px;
+    width: 90%;
+}
+.btns{
+    display: flex;
+    gap: 20px;
+}
+.btns >:nth-child(1){
+    padding: 10px 20px;
+    background-color:black;
+    color: white;
+    border-radius:20px;
+    font-size:15px ;
+    font-weight: 600;
+    border: 2px solid black;
+}
+.btns >:nth-child(2){
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    border-radius:20px;
+    font-size:15px ;
+    font-weight: 600;
+    border: 2px solid black;
+}
+.btns >:nth-child(1):hover{
+    color:black;
+    background-color:darkorange;
+}
+.btns >:nth-child(2):hover{
+    color:black;
+    background-color:darkorange;
+}
+.social{
+    display: flex;
+    gap: 10px;
+   margin-top: 10px;
+   cursor: pointer;
+}
+.social img{
+    width: 50px;
+    transition: all 0.3s ease;
+}
+.social img:hover{
+    transform: scale(0.9);
+}
+@media(max-width:1024px){
+.sec1{
+    flex-direction: column;
+    
+}
+.sec1-2{
+    display: flex;
+    align-items: center;
+    
+}
+.sec1-1 img{
+    margin-left: 0px;
+}
+p{
+    text-align: center;
+}
+.logo{
+    text-align: start;
+}
+}
+@media(max-width:767px){
+.sec1{
+    flex-direction: column;
+    
+}
+.sec1-2{
+    display: flex;
+    align-items: center;
+    padding-bottom: 50px;
+    
+}
+.sec1-1 img{
+    margin-left: 0px;
+}
+p{
+    text-align: justify;
+    padding-left: 11.5px;
+    padding-right: 10.5px;
+    margin: 2.5px;
+    width: 80%;
+    
+}
+h1{
+    text-wrap:nowrap ;
+    font-size: 25px;
+}
+.sec1-1{
+    margin-top: 50px;
+}
+}
